@@ -4,9 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:38BDF8&height=170&section=header&text=Harikrishna%20P%20S&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Team%20Lead%20AI%20%40%20Zerone%20Consulting&descSize=16&descAlignY=58" width="100%" alt="Header Banner" />
 
 <!-- Header Typing Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Harikrishna+P+S+%F0%9F%91%8B;AI+Engineer+%7C+Agentic+AI+%26+LLM+Systems;Architecting+Multi-Agent+%26+RAG+Pipelines;Building+Production+AI+%26+Full-Stack+Apps" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Harikrishna+P+S+%F0%9F%91%8B;AI+Engineer+%7C+Agentic+AI+%26+LLM+Systems;Architecting+Multi-Agent+%26+RAG+Pipelines;Building+Production+AI+%26+Full-Stack+Apps" alt="Typing SVG" />
 
 <p align="center">
   <strong>AI Engineer</strong> based in <strong>Kochi, Kerala, India</strong> 🇮🇳<br/>
