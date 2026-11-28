@@ -52,7 +52,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="Divider" />
 
-### 📊 GitHub Activity
+### ⚡ GitHub Activity
 
 <div align="center">
   <picture>
