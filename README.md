@@ -1,8 +1,11 @@
 <div align="center">
 
+<!-- Animated Wave Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:38BDF8&height=170&section=header&text=Harikrishna%20P%20S&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Team%20Lead%20AI%20%40%20Zerone%20Consulting&descSize=16&descAlignY=58" width="100%" alt="Header Banner" />
+
 <!-- Header Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Harikrishna+P+S+%F0%9F%91%8B;AI+Engineer;Building+Intelligent+Systems+%26+Web+Apps;Exploring+LLMs%2C+Agents+%26+Full-Stack+Tech" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Harikrishna+P+S+%F0%9F%91%8B;AI+Engineer+%7C+Team+Lead+AI;Building+Intelligent+Systems+%26+Web+Apps;Exploring+LLMs%2C+Agents+%26+Full-Stack+Tech" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -30,7 +33,7 @@
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ### 👨‍💻 About Me
 
@@ -40,14 +43,14 @@
 - ✍️ **Writing:** Sharing engineering notes and learnings at **[blog.harikrishnaps.com](https://blog.harikrishnaps.com)**.
 - 💬 **Ask me about:** AI engineering, LLM integrations, TypeScript, React, Python, and shipping production software.
 
----
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ### 💼 Experience
 
 - **Team Lead – AI** @ **Zerone Consulting** *(Kochi, India)*
   - Leading AI engineering initiatives, architecting intelligent workflows, and guiding delivery of AI-powered solutions.
 
----
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ### 🧰 Tech Stack
 
@@ -74,15 +77,15 @@
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ### 🚀 Featured Project
 
 | Project | Description | Stack |
-| :--- | :--- | :--- |
+| :<img src="assets/divider.svg" width="100%" alt="Divider" /> | :<img src="assets/divider.svg" width="100%" alt="Divider" /> | :<img src="assets/divider.svg" width="100%" alt="Divider" /> |
 | **[finlogics-app](https://github.com/harikrishna-ps/finlogics-app)** | A privacy-focused personal finance tracker with automated tracking features. | `TypeScript` |
 
----
+<img src="assets/divider.svg" width="100%" alt="Divider" />
 
 ### 📊 GitHub Analytics
 
@@ -103,8 +106,19 @@
   </a>
 </div>
 
----
+<br/>
 
 <div align="center">
-  <i>Thanks for stopping by! Feel free to connect on <a href="https://www.linkedin.com/in/harikrishna-ps">LinkedIn</a> or check out my writing at <a href="https://blog.harikrishnaps.com">blog.harikrishnaps.com</a>.</i>
+  <a href="https://github.com/harikrishna-ps">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=harikrishna-ps&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Activity Graph" />
+  </a>
+</div>
+
+<br/>
+
+<img src="assets/divider.svg" width="100%" alt="Animated Divider" />
+
+<div align="center">
+  <p><i>Thanks for stopping by! Feel free to connect on <a href="https://www.linkedin.com/in/harikrishna-ps">LinkedIn</a> or check out my writing at <a href="https://blog.harikrishnaps.com">blog.harikrishnaps.com</a>.</i></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:38BDF8&height=100&section=footer" width="100%" alt="Footer Wave" />
 </div>
